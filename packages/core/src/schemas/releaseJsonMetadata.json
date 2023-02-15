@@ -116,6 +116,9 @@
                   },
                   "sha256": {
                     "type": "string"
+                  },
+                  "uri": {
+                    "type": "string"
                   }
                 },
                 "required": ["mime", "purpose", "width", "height", "sha256"]
@@ -136,6 +139,9 @@
                     "type": "integer"
                   },
                   "sha256": {
+                    "type": "string"
+                  },
+                  "uri": {
                     "type": "string"
                   }
                 },
